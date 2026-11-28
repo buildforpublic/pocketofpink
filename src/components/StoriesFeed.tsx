@@ -38,7 +38,7 @@ export function StoryCard({ s }: { s: Story }) {
   return (
     <a href={`#/stories/${s.id}`} className="group block overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow hover:shadow-xl">
       {s.photos[0] ? (
-        <img src={s.photos[0]} alt="" className="aspect-[4/5] w-full object-cover transition-transform group-hover:scale-[1.02]" loading="lazy" />
+        <img src={s.photos[0]} alt="" className="w-full transition-transform group-hover:scale-[1.02]" loading="lazy" />
       ) : (
         <div className="aspect-[4/5] w-full bg-pop-cream" />
       )}
