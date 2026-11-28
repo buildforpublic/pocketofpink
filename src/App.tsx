@@ -14,6 +14,8 @@ import DonationModal from './components/DonationModal';
 import EditToolbar from './components/EditToolbar';
 import ExpressToEmpower from './pages/ExpressToEmpower';
 import Altorithm from './pages/Altorithm.tsx';
+import Stories from './pages/Stories';
+import StoriesSection from './components/StoriesSection';
 
 function App() {
   const [isDonationModalOpen, setIsDonationModalOpen] = useState(false);
@@ -51,11 +53,14 @@ function App() {
 
   const isExpress = route === '/express-to-empower';
   const isAltorithm = route === '/altorithm';
+  const isStories = route === '/stories' || route.startsWith('/stories/');
 
   return (
     <div className="min-h-screen bg-white overflow-x-hidden w-full relative">
       {isExpress ? (
         <ExpressToEmpower />
+      ) : isStories ? (
+        <Stories route={route} />
       ) : isAltorithm ? (
         <Altorithm />
       ) : (
@@ -66,6 +71,7 @@ function App() {
           <Mission />
           <Team />
           <Projects />
+          <StoriesSection />
           <MediaMentions />
           <Supporters />
           <GetInvolved onDonateClick={handleDonateClick} />

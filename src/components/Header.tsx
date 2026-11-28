@@ -18,15 +18,18 @@ const Header: React.FC<HeaderProps> = ({ onDonateClick }) => {
     { name: 'Team', href: '#team' },
     { name: 'Initiatives', href: '#initiatives' },
     { name: 'Media', href: '#media' },
+    { name: 'Stories', href: '#/stories' },
     { name: 'Get Involved', href: '#get-involved' },
     { name: 'Contact', href: '#contact' },
   ];
 
   const scrollToSection = (href: string) => {
     const currentPath = window.location.hash;
-    const isOnSubpage = currentPath.includes('/express-to-empower') || currentPath.includes('/altorithm');
+    const isOnSubpage =
+      currentPath.includes('/express-to-empower') || currentPath.includes('/altorithm') || currentPath.includes('/stories');
 
-    if (isOnSubpage) {
+    // Links to other pages (e.g. #/stories) always change the page.
+    if (isOnSubpage || href.startsWith('#/')) {
       window.location.hash = href;
     } else {
       const element = document.querySelector(href);
