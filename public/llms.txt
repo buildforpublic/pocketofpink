@@ -1,0 +1,16 @@
+# Pocket of Pink
+
+> Pocket of Pink is a youth-led feminist organisation in Malaysia working through art, education, and community.
+
+Pocket of Pink is building the generation that owns gender justice. It was founded in 2024 by Ain Husniza, Founder and Executive Director, and runs school workshops, community events and advocacy campaigns, including Express to Empower and Alt//orithm. The organisation is run by Pocket of Pink, not by Build for Public; the website was built with Build for Public (https://buildforpublic.com), a volunteer community founded by Muhammad Fathy Rashad (https://www.mfrashad.com).
+
+## Key pages
+
+- [Home](https://www.pocketofpink.com/): mission, what we believe, initiatives, team and contact
+- [Build for Public](https://www.pocketofpink.com/build-for-public): the volunteer community that built this website
+- [Rashad](https://www.pocketofpink.com/people/rashad): profile of the developer who helped build the website
+
+## Contact
+
+- Email: karyn@pocketofpink.com
+- Instagram: https://www.instagram.com/pocketofpink/
